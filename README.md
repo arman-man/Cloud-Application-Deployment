@@ -1,9 +1,10 @@
 # Google-Cloud-Platform-API
-Developed a cloud application for freight and harbor logistics, deployed onto Google Cloud Platform, with a focus on security to protect user data.
 
-Implemented a RESTful API with Node.js and Express.js, backed by Google Datastore, and created a responsive user interface using Handlebars.js, HTML, and CSS.
+Built a RESTful API using Node.js and Express.js deployed with Google Cloud Platform services.
 
-Utilized Auth0 for OAuth 2.0 authorization and OpenID Connect authentication, focusing on secure user access and data protection.
+Used Google Datastore as a NoSQL data store for persistent application data.
+
+Implemented OAuth 2.0 and OpenID Connect authentication with Auth0 to provide secure user access.
 
 ## Installation & Running Locally
 Open the file ```constants.js``` and change the value of ```APP_URL``` to ```http://localhost:8080```
