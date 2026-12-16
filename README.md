@@ -1,10 +1,6 @@
-# Google-Cloud-Platform-API
+# Cloud-Application-Deployment
 
-Built a RESTful API using Node.js and Express.js deployed with Google Cloud Platform services.
-
-Used Google Datastore as a NoSQL data store for persistent application data.
-
-Implemented OAuth 2.0 and OpenID Connect authentication with Auth0 to provide secure user access.
+Deployed a Node.js REST API on Google Cloud Platform, configured Google Datastore, and implemented user access using Auth0, OAuth 2.0, and OpenID Connect.
 
 ## Installation & Running Locally
 Open the file ```constants.js``` and change the value of ```APP_URL``` to ```http://localhost:8080```
